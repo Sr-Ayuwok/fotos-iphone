@@ -1,0 +1,13 @@
+Fotos iPhone no es un programa de Apple. Su código está en la carpeta donde se instala, en los archivos .py, y se puede leer.
+Lleva dentro estas piezas de otras personas, sin cambios salvo donde se dice:
+
+FFmpeg 9.0.2 (para los videos). Licencia GPL 3, en GPL-3.txt. Lo hizo gyan.dev con x264, x265 y otras piezas libres.
+  Programa y código fuente: https://www.gyan.dev/ffmpeg/builds/  y  https://ffmpeg.org/download.html
+
+pillow-heif 1.9.0 con libheif, libde265 y x265 (para las fotos HEIC). GPL 2 y LGPL 3, en GPL-2.txt y LGPL-3.txt.
+  Código fuente: https://github.com/bigcat88/pillow_heif  https://github.com/strukturag/libheif  https://github.com/strukturag/libde265  https://bitbucket.org/multicoreware/x265_git
+
+Analizador de fotos: CLIP ViT-B/32, de OpenAI. Licencia MIT. Está cambiado: se dejó solo la parte que mira fotos y se comprimió.
+  https://github.com/openai/CLIP
+
+Python 3.12 (python\LICENSE.txt), Pillow, segno e imageio-ffmpeg: sus licencias están en python\Lib\site-packages, en las carpetas que terminan en «dist-info».
